@@ -1,4 +1,5 @@
 # Ex. No: 6 Identifying MAC and IP Addresses Using Packet Tracer
+# Date:17/11/2026
 ________________________________________
 # Objective
 To use Cisco Packet Tracer simulation mode to capture and analyze MAC and IP address information for both local and remote network communication.
@@ -12,7 +13,9 @@ ________________________________________
 # Description:
 •	The topology contains a local network (172.16.31.0/24) connected to a remote network (10.10.10.0/24) via a router.<br>
 •	Devices include PCs, switches, hub, and wireless AP.<br>
-(Insert screenshot of your Packet Tracer setup here)<br>
+
+<img width="640" height="376" alt="image" src="https://github.com/user-attachments/assets/f529f934-105f-44d0-b956-dae6572e0231" />
+
 ________________________________________
 # IP Addressing Table
 (Example – actual values from simulation)<br>
@@ -48,31 +51,15 @@ Switch1	000C:85CC:1DA7	00D0:D311:C788	N/A	N/A<br>
 ________________________________________
 # Output (Screenshots)
 •	PDU details for local communication<br>
-step 1
-
-<img width="593" height="630" alt="Screenshot 2026-08-05 104119" src="https://github.com/user-attachments/assets/e2998238-b1cd-46c5-a88f-977e3076aaaf" />
-<img width="1335" height="911" alt="Screenshot 2026-08-05 104242" src="https://github.com/user-attachments/assets/0091f2a9-8ee6-4b8b-a92f-e1ba994fad0c" />
-
-step 2
-
-<img width="1467" height="937" alt="Screenshot 2026-08-05 104413" src="https://github.com/user-attachments/assets/d07af256-6f8f-414a-9c6d-a47439c5ebf9" />
-<img width="1545" height="971" alt="Screenshot 2026-08-05 104429" src="https://github.com/user-attachments/assets/b2fc12e6-f8c2-443a-b092-503c06ca2142" />
-
-<img width="1732" height="1005" alt="Screenshot 2026-08-05 104550" src="https://github.com/user-attachments/assets/7b5bd6a5-a661-4a95-86e4-0b8c673af274" />
-<img width="1597" height="962" alt="Screenshot 2026-08-05 104645" src="https://github.com/user-attachments/assets/7eac0f10-e4f8-4847-b195-7fd84bcdce41" />
-
-
+<img width="640" height="376" alt="Screenshot 2026-11-17 173937" src="https://github.com/user-attachments/assets/af544ced-ce46-4ada-bbbe-02645e25802c" />
+<img width="640" height="376" alt="Screenshot 2026-11-17 174522" src="https://github.com/user-attachments/assets/e676ddcf-cd9a-421a-9315-3333f3ec1d51" />
+<img width="640" height="376" alt="Screenshot 2026-11-17 174647" src="https://github.com/user-attachments/assets/da6cb59a-f02f-4d08-bbb7-d8c18efbeff6" />
 
 •	PDU details for remote communication<br>
-
-<img width="1917" height="1132" alt="Screenshot 2026-08-05 105329" src="https://github.com/user-attachments/assets/150e1764-be0b-4f69-a1a2-36fa417c2061" />
-<img width="1660" height="1008" alt="Screenshot 2026-08-05 105553" src="https://github.com/user-attachments/assets/912d8543-5f58-4000-8b5e-c7abb439999e" />
-
+<img width="637" height="376" alt="Screenshot 2026-11-17 174753" src="https://github.com/user-attachments/assets/d8cd8ff3-0fb2-4478-b3c9-d5a76e85750d" />
 
 •	Tables showing MAC/IP changes through each device<br>
-
-<img width="1910" height="1195" alt="Screenshot 2026-08-05 110200" src="https://github.com/user-attachments/assets/49b2cc53-33dd-4f2c-906a-6c54b97aa83b" />
-
+<img width="628" height="376" alt="Screenshot 2026-11-17 174827" src="https://github.com/user-attachments/assets/c53c7c9b-06f8-4730-8743-e0f70e562866" />
 
 ________________________________________
 # Result
