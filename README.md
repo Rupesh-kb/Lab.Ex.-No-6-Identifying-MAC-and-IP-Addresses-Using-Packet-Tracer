@@ -13,7 +13,8 @@ ________________________________________
 •	The topology contains a local network (172.16.31.0/24) connected to a remote network (10.10.10.0/24) via a router.<br>
 •	Devices include PCs, switches, hub, and wireless AP.<br>
 
-<img width="1157" height="682" alt="image" src="https://github.com/user-attachments/assets/d158cb77-71d1-4754-9ceb-68716cd44b81" />
+<img width="742" height="620" alt="image" src="https://github.com/user-attachments/assets/e4818547-dd06-4993-bb8b-535d33d1663a" />
+
 
 
 ________________________________________
