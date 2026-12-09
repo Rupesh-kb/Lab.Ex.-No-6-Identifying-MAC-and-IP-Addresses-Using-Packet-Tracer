@@ -13,7 +13,8 @@ ________________________________________
 •	The topology contains a local network (172.16.31.0/24) connected to a remote network (10.10.10.0/24) via a router.<br>
 •	Devices include PCs, switches, hub, and wireless AP.<br>
 
-<img width="640" height="376" alt="image" src="https://github.com/user-attachments/assets/f529f934-105f-44d0-b956-dae6572e0231" />
+<img width="1157" height="682" alt="image" src="https://github.com/user-attachments/assets/d158cb77-71d1-4754-9ceb-68716cd44b81" />
+
 
 ________________________________________
 # IP Addressing Table
@@ -50,15 +51,18 @@ Switch1	000C:85CC:1DA7	00D0:D311:C788	N/A	N/A<br>
 ________________________________________
 # Output (Screenshots)
 •	PDU details for local communication<br>
-<img width="640" height="376" alt="Screenshot 2026-11-17 173937" src="https://github.com/user-attachments/assets/af544ced-ce46-4ada-bbbe-02645e25802c" />
-<img width="640" height="376" alt="Screenshot 2026-11-17 174522" src="https://github.com/user-attachments/assets/e676ddcf-cd9a-421a-9315-3333f3ec1d51" />
-<img width="640" height="376" alt="Screenshot 2026-11-17 174647" src="https://github.com/user-attachments/assets/da6cb59a-f02f-4d08-bbb7-d8c18efbeff6" />
+<img width="1157" height="682" alt="image" src="https://github.com/user-attachments/assets/1e9415b9-4579-4428-b31a-3a7587b4dda9" />
+
+<img width="1156" height="682" alt="image" src="https://github.com/user-attachments/assets/8e4fc3f7-9d99-44ec-b6d8-22f9aa033ab8" />
+
+<img width="1161" height="682" alt="image" src="https://github.com/user-attachments/assets/5c7b0f71-8582-4781-84db-4ff8b2a94135" />
 
 •	PDU details for remote communication<br>
-<img width="637" height="376" alt="Screenshot 2026-11-17 174753" src="https://github.com/user-attachments/assets/d8cd8ff3-0fb2-4478-b3c9-d5a76e85750d" />
+<img width="1155" height="686" alt="image" src="https://github.com/user-attachments/assets/19c67da4-ac76-49de-b9a5-4d31bd023708" />
 
 •	Tables showing MAC/IP changes through each device<br>
-<img width="628" height="376" alt="Screenshot 2026-11-17 174827" src="https://github.com/user-attachments/assets/c53c7c9b-06f8-4730-8743-e0f70e562866" />
+<img width="983" height="475" alt="image" src="https://github.com/user-attachments/assets/5d12489d-5ff3-4a17-a0a3-dd02aae7c151" />
+
 
 ________________________________________
 # Result
